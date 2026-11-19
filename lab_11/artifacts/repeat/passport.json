@@ -1,0 +1,57 @@
+{
+  "start_msk": "2026-11-19T12:22:11+03:00",
+  "environment": "Локальная среда",
+  "machine": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.8",
+  "torch": "2.4.1",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "threads": 4,
+  "kind": "disc_noise",
+  "dataset_seed": 7,
+  "train": 4096,
+  "test": 1024,
+  "train_sha256": "9e93590693f267e85a38058e95f1a9342b8c88f8271cc67ccef0a5671b620c52",
+  "test_sha256": "0d2a4c23f4bd2eba454589cd3ea568ebd979ddceadba75bd5c9c582449204b21",
+  "seeds": [
+    101
+  ],
+  "config": {
+    "A": {
+      "z": 32,
+      "gw": 1.0,
+      "bn": true,
+      "lr_g": 0.0002,
+      "lr_d": 0.0002,
+      "beta1": 0.5,
+      "loss": "nonsat",
+      "steps": 1500,
+      "batch": 64,
+      "n_critic": 1,
+      "smooth": 1.0,
+      "noise": 0.0,
+      "sn": false,
+      "gp": 10.0,
+      "drop": 0.0,
+      "n_train": 4096
+    },
+    "B": {
+      "z": 8,
+      "gw": 1.0,
+      "bn": true,
+      "lr_g": 0.0002,
+      "lr_d": 0.0002,
+      "beta1": 0.5,
+      "loss": "nonsat",
+      "steps": 1500,
+      "batch": 64,
+      "n_critic": 1,
+      "smooth": 1.0,
+      "noise": 0.0,
+      "sn": false,
+      "gp": 10.0,
+      "drop": 0.0,
+      "n_train": 4096
+    }
+  }
+}

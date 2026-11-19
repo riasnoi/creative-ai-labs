@@ -1,0 +1,46 @@
+[
+  {
+    "metric": "nn_psnr",
+    "a": 18.860026550292968,
+    "s": 0.5132112876732099,
+    "b": 18.312641906738282,
+    "delta": -0.5473846435546861,
+    "ratio": 1.0665873037134683,
+    "threshold": false,
+    "tolerance": 0.5,
+    "practical": true
+  },
+  {
+    "metric": "coverage",
+    "a": 0.904296875,
+    "s": 0.15486446238238252,
+    "b": 0.725390625,
+    "delta": -0.17890625000000004,
+    "ratio": 1.1552440582414247,
+    "threshold": false,
+    "tolerance": 0.1,
+    "practical": true
+  },
+  {
+    "metric": "diversity",
+    "a": 0.9008622884750366,
+    "s": 0.025467424818165656,
+    "b": 0.9210990905761719,
+    "delta": 0.02023680210113532,
+    "ratio": 0.7946151699916127,
+    "threshold": false,
+    "tolerance": 0.05,
+    "practical": false
+  },
+  {
+    "metric": "seconds",
+    "a": 204.8120125668589,
+    "s": 27.83602342393044,
+    "b": 238.0956703576725,
+    "delta": 33.283657790813606,
+    "ratio": 1.1957044755968942,
+    "threshold": false,
+    "tolerance": null,
+    "practical": null
+  }
+]
