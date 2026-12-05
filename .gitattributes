@@ -84,3 +84,7 @@ lab_10/artifacts/main/** -text
 # Exact teaching sources and experiment artifacts for LR11.
 lab_11/src/original/** -text
 lab_11/artifacts/** -text
+
+# Exact teaching sources and primary experiment exports for LR12.
+lab_12/src/original/** -text
+lab_12/artifacts/** -text
