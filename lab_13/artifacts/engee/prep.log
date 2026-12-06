@@ -1,0 +1,14 @@
+2026-12-05T18:33:39+00:00
+InceptionV3
+2026-12-05T18:37:27+00:00
+disc_noise real_train_bilinear 225 с
+disc_noise real_test_bilinear 110 с
+disc_noise real_train_nearest 108 с
+disc_noise base_300_bilinear 108 с
+disc_noise base_700_bilinear 105 с
+disc_noise base_1500_bilinear 213 с
+disc_noise base_3000_bilinear 216 с
+disc_noise strong_3000_bilinear 109 с
+disc_noise base_1500_nearest 106 с
+disc_noise base_3000_nearest 106 с
+2026-12-05T19:00:56+00:00

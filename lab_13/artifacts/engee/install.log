@@ -1,0 +1,16 @@
+Looking in indexes: https://download.pytorch.org/whl/cpu
+Collecting torchvision==0.19.1+cpu
+  Downloading torchvision-0.19.1%2Bcpu-cp311-cp311-linux_x86_64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 18.2 MB/s  0:00:00
+Installing collected packages: torchvision
+Successfully installed torchvision-0.19.1+cpu
+Collecting pytorch-fid==0.3.0
+  Downloading pytorch_fid-0.3.0-py3-none-any.whl.metadata (5.3 kB)
+Collecting scipy==1.14.1
+  Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (60 kB)
+Downloading pytorch_fid-0.3.0-py3-none-any.whl (15 kB)
+Downloading scipy-1.14.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (41.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41.2/41.2 MB 34.7 MB/s  0:00:01
+Installing collected packages: scipy, pytorch-fid
+
+Successfully installed pytorch-fid-0.3.0 scipy-1.14.1
