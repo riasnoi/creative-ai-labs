@@ -1,0 +1,127 @@
+{
+ "c1": {
+  "sharpen_then_style": {
+   "content_dist": 0.4132,
+   "style_dist": 0.5282,
+   "ssim": 0.7668,
+   "color_dist": 0.0059,
+   "edge": 0.079
+  },
+  "style_then_sharpen": {
+   "content_dist": 0.4588,
+   "style_dist": 0.9202,
+   "ssim": 0.6417,
+   "color_dist": 0.0086,
+   "edge": 0.1017
+  },
+  "style_only": {
+   "content_dist": 0.3751,
+   "style_dist": 0.5142,
+   "ssim": 0.7876,
+   "color_dist": 0.0071,
+   "edge": 0.0693
+  },
+  "content_edge": 0.0562
+ },
+ "c2": {
+  "sharpen_then_style": {
+   "content_dist": 0.5929,
+   "style_dist": 0.3899,
+   "ssim": 0.6623,
+   "color_dist": 0.0573,
+   "edge": 0.0877
+  },
+  "style_then_sharpen": {
+   "content_dist": 0.6644,
+   "style_dist": 0.6312,
+   "ssim": 0.5227,
+   "color_dist": 0.0583,
+   "edge": 0.1112
+  },
+  "style_only": {
+   "content_dist": 0.5909,
+   "style_dist": 0.3769,
+   "ssim": 0.6578,
+   "color_dist": 0.0574,
+   "edge": 0.0794
+  },
+  "content_edge": 0.0527
+ },
+ "c3": {
+  "sharpen_then_style": {
+   "content_dist": 0.6082,
+   "style_dist": 0.608,
+   "ssim": 0.7978,
+   "color_dist": 0.0323,
+   "edge": 0.0796
+  },
+  "style_then_sharpen": {
+   "content_dist": 0.6243,
+   "style_dist": 1.1933,
+   "ssim": 0.744,
+   "color_dist": 0.0291,
+   "edge": 0.1069
+  },
+  "style_only": {
+   "content_dist": 0.5454,
+   "style_dist": 0.5387,
+   "ssim": 0.8328,
+   "color_dist": 0.0278,
+   "edge": 0.0718
+  },
+  "content_edge": 0.0761
+ },
+ "c4": {
+  "sharpen_then_style": {
+   "content_dist": 0.4522,
+   "style_dist": 1.4233,
+   "ssim": 0.8746,
+   "color_dist": 0.0681,
+   "edge": 0.053
+  },
+  "style_then_sharpen": {
+   "content_dist": 0.5405,
+   "style_dist": 1.8628,
+   "ssim": 0.8416,
+   "color_dist": 0.0681,
+   "edge": 0.0634
+  },
+  "style_only": {
+   "content_dist": 0.3616,
+   "style_dist": 1.2655,
+   "ssim": 0.8893,
+   "color_dist": 0.0684,
+   "edge": 0.0449
+  },
+  "content_edge": 0.0553
+ },
+ "c5": {
+  "sharpen_then_style": {
+   "content_dist": 0.5134,
+   "style_dist": 0.9218,
+   "ssim": 0.8347,
+   "color_dist": 0.0827,
+   "edge": 0.0525
+  },
+  "style_then_sharpen": {
+   "content_dist": 0.657,
+   "style_dist": 1.2778,
+   "ssim": 0.7182,
+   "color_dist": 0.0837,
+   "edge": 0.0644
+  },
+  "style_only": {
+   "content_dist": 0.5263,
+   "style_dist": 0.821,
+   "ssim": 0.8446,
+   "color_dist": 0.0837,
+   "edge": 0.0437
+  },
+  "content_edge": 0.0433
+ },
+ "_env": {
+  "torch": "2.4.1+cu121",
+  "threads": 3,
+  "date": "2026-10-08 04:54"
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-12-09T16:05:11.893601+03:00",
+  "finished_at": "2026-12-09T16:05:42.878827+03:00",
+  "seconds_with_loading": 30.98,
+  "model": "stabilityai/sd-turbo",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "prompt": "poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+  "brief": 3,
+  "settings": {
+    "seed": 101,
+    "num_inference_steps": 1,
+    "guidance_scale": 0.0,
+    "height": 512,
+    "width": 512
+  },
+  "dtype": "float32",
+  "scheduler": "EulerDiscreteScheduler",
+  "environment": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "device": "cpu",
+    "python": "3.12.8",
+    "threads": 4,
+    "packages": {
+      "torch": "2.4.1",
+      "diffusers": "0.32.2",
+      "transformers": "4.49.0",
+      "Pillow": "11.1.0",
+      "numpy": "1.26.4"
+    }
+  },
+  "file_sha256": "94a51d8f5f5dcd9b506a3701e72803cf18f3592c3d4c95146fcac8ef7d5fca3d",
+  "pixel_sha256": "cefd46a850ca0bc180c9827634d20530a8d459ee7df71fe07f05d229a550e899"
+}

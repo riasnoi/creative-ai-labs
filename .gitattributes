@@ -92,3 +92,8 @@ lab_12/artifacts/** -text
 # Exact teaching sources and primary experiment exports for LR13.
 lab_13/src/original/** -text
 lab_13/artifacts/** -text
+
+# Exact teaching sources and primary Engee exports for LR14.
+lab_14/src/original/** -text whitespace=cr-at-eol
+lab_14/artifacts/** -text whitespace=cr-at-eol
+lab_14/docs/LICENSE_model.md -text -whitespace

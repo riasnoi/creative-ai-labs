@@ -1,0 +1,3 @@
+Хеши, порядок событий, конфигурации, журналы и повтор A совпали.
+A метрики PNG {'content_dist': 0.5442, 'style_dist': 0.5413, 'ssim': 0.8347, 'color_dist': 0.0282} PNG − float32 {'content_dist': 0.0001, 'style_dist': 0.0002, 'ssim': -0.0001, 'color_dist': 0.0}
+B метрики PNG {'content_dist': 0.943, 'style_dist': 0.3401, 'ssim': 0.7675, 'color_dist': 0.0279} PNG − float32 {'content_dist': 0.0001, 'style_dist': 0.0, 'ssim': -0.0001, 'color_dist': 0.0}

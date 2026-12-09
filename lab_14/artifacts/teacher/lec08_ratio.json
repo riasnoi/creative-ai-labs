@@ -1,0 +1,34 @@
+{
+ "0.1": {
+  "content_dist": 0.1524,
+  "style_dist": 0.7759,
+  "ssim": 0.9348,
+  "color_dist": 0.0137,
+  "seconds": 14.2,
+  "evals": 42,
+  "sha256": "d28c3142ff61d96f"
+ },
+ "0.01": {
+  "content_dist": 0.3751,
+  "style_dist": 0.5142,
+  "ssim": 0.7876,
+  "color_dist": 0.0071,
+  "seconds": 13.5,
+  "evals": 43,
+  "sha256": "5bcda4ca8b9eba62"
+ },
+ "0.001": {
+  "content_dist": 0.7082,
+  "style_dist": 0.3532,
+  "ssim": 0.7144,
+  "color_dist": 0.0063,
+  "seconds": 13.9,
+  "evals": 43,
+  "sha256": "d73f69288d07d269"
+ },
+ "_env": {
+  "torch": "2.4.1+cu121",
+  "threads": 3,
+  "date": "2026-10-08 04:50"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "c1": {
+  "content": 0.2504,
+  "style_image": 0.1134,
+  "stylized_0.01": 0.1846,
+  "stylized_0.001": 0.1677
+ },
+ "c2": {
+  "content": 0.3072,
+  "style_image": 0.1527,
+  "stylized_0.01": 0.276,
+  "stylized_0.001": 0.25
+ },
+ "c3": {
+  "content": 0.2102,
+  "style_image": 0.1403,
+  "stylized_0.01": 0.2048,
+  "stylized_0.001": 0.197
+ },
+ "c4": {
+  "content": 0.2677,
+  "style_image": 0.1067,
+  "stylized_0.01": 0.2902,
+  "stylized_0.001": 0.2938
+ },
+ "c5": {
+  "content": 0.2098,
+  "style_image": 0.1007,
+  "stylized_0.01": 0.2028,
+  "stylized_0.001": 0.1861
+ },
+ "_env": {
+  "torch": "2.4.1+cu121",
+  "threads": 3,
+  "date": "2026-10-08 04:57"
+ }
+}
