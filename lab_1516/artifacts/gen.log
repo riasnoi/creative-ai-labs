@@ -1,0 +1,21 @@
+2026-12-16T23:56:33.286+03:00 3ffb90c9e51ab6949fe937d780ea5441f58b649b331b24a2233d73e15581fb22 {'python': '3.11.11', 'platform': 'Linux-6.8.0-117-generic-x86_64-with-glibc2.35', 'device': 'cpu', 'threads': 4, 'dtype': 'float32', 'versions': {'torch': '2.4.1+cpu', 'torchvision': '0.19.1+cpu', 'diffusers': '0.32.2', 'transformers': '4.57.6', 'numpy': '2.1.3', 'Pillow': '11.1.0', 'safetensors': '0.8.0', 'huggingface-hub': '0.36.2'}}
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:14<00:58, 14.52s/it]Loading pipeline components...:  40%|████      | 2/5 [00:14<00:18,  6.11s/it]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  60%|██████    | 3/5 [00:15<00:06,  3.46s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:15<00:02,  2.13s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:16<00:00,  1.93s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:16<00:00,  3.34s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+2026-12-16T23:57:18.860+03:00 A1_raw 19.0546 2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9
+2026-12-16T23:57:39.086+03:00 A2_raw 20.1133 c4b08a53fd20602d9263f94d878313329b8d8475bbbb3a97521c523b2aa269a6
+2026-12-16T23:57:57.834+03:00 A3_raw 18.6696 51e6cb31850480b09a6b9b4db3d5afd4f522890d3afdbcc28416a36d8f8c5e80
+2026-12-16T23:58:20.303+03:00 A4_raw 22.3714 4407e49379c73864ba2063c67249909cb443ae0241550f1d40d04cc5220ee148
+2026-12-16T23:58:39.059+03:00 A5_raw 18.6479 fdea50f55e6340dc6ef3801ad6ef81aad3d6f22dbe41fb7dbf1b79c44f7ae389
+2026-12-16T23:58:58.074+03:00 A6_raw 18.9293 d2c8ed9be90124ba955e75f32e292d8df931c619fd4ca62c1f1d262e83f45e96
+2026-12-16T23:59:16.773+03:00 B1_raw 18.5918 264a4860dc8ad91fd7cd64a66d4f2bfd7ef5548e7d2b86a78c87a2ff5f649527
+2026-12-16T23:59:34.531+03:00 B2_raw 17.6456 a7964478dec098b4ce807a8ea91be674e4820106d040379e72df209013381105
+2026-12-16T23:59:52.711+03:00 B3_raw 18.0869 06bb1d77718f92c7f18699831b84ac8414470fa75ae2f29b9ff241c6183ed549
+2026-12-17T00:00:11.184+03:00 B4_raw 18.3797 d75358128c695bea123911fb2e8135c400535ae3f5d4c65d0052836ab5c732af
+2026-12-17T00:00:27.434+03:00 B5_raw 16.1395 787dcabb7c3146cf9cdffdecae6012b3b2da2f8c7d1fa3793f62a860a434838f
+2026-12-17T00:00:45.021+03:00 B6_raw 17.5053 bc6ab644cc5955169c59556af44abc6c237b5b77cf2fd12c6420bf6b53cfbb95

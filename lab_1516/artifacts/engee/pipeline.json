@@ -1,0 +1,463 @@
+{
+  "started": "2026-12-16T23:56:33.268+03:00",
+  "spec": "3ffb90c9e51ab6949fe937d780ea5441f58b649b331b24a2233d73e15581fb22",
+  "env": {
+    "python": "3.11.11",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.35",
+    "device": "cpu",
+    "threads": 4,
+    "dtype": "float32",
+    "versions": {
+      "torch": "2.4.1+cpu",
+      "torchvision": "0.19.1+cpu",
+      "diffusers": "0.32.2",
+      "transformers": "4.57.6",
+      "numpy": "2.1.3",
+      "Pillow": "11.1.0",
+      "safetensors": "0.8.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "client": {
+    "brief": "poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+    "style": "style_vangogh.jpg",
+    "themes": [
+      "a DNA double helix",
+      "a nebula with a lone space probe",
+      "crystals under a microscope",
+      "solar panels and wind turbines",
+      "a neural network of glowing nodes",
+      "a globe with ocean currents"
+    ]
+  },
+  "variant": 13,
+  "model": "stabilityai/sd-turbo",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "guidance": 0,
+  "steps": 1,
+  "size": 512,
+  "origin": {
+    "A": "ChatGPT, series_prompt(3), json_to_prompt",
+    "B": "Выбор студента: тема + полный бриф, по demo1516.py"
+  },
+  "prompts": {
+    "A": [
+      "DNA double helix formed by connected constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Abstract constellation nebula with a lone space probe, Dark cosmic background with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Microscopic crystals formed by interconnected geometric constellation nodes, Dark microscopic field with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Solar panels and wind turbines formed by connected nodes, Dark abstract landscape with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Neural network of glowing interconnected constellation nodes, Dark abstract space with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Geometric globe with ocean currents connecting constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo"
+    ],
+    "B": [
+      "a DNA double helix, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a nebula with a lone space probe, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "crystals under a microscope, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "solar panels and wind turbines, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a neural network of glowing nodes, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a globe with ocean currents, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo"
+    ]
+  },
+  "raw": {
+    "A1": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9",
+      "file": "270a482a83e32767fcba7df1f920ef317abd1016f3d0ad246ce8218a6dc45f06",
+      "elapsed": 19.0546,
+      "saved": "2026-12-16T23:57:18.860+03:00"
+    },
+    "A2": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "c4b08a53fd20602d9263f94d878313329b8d8475bbbb3a97521c523b2aa269a6",
+      "file": "f2a0017e28bc7ca980488504976ca87c08a8b2b190fbbf5fe7ab82a8f91dae18",
+      "elapsed": 20.1133,
+      "saved": "2026-12-16T23:57:39.086+03:00"
+    },
+    "A3": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "51e6cb31850480b09a6b9b4db3d5afd4f522890d3afdbcc28416a36d8f8c5e80",
+      "file": "74d92adae86cbae65d5a6354a5dabe1c0efc46573912bb17bd8b02f61c57e69b",
+      "elapsed": 18.6696,
+      "saved": "2026-12-16T23:57:57.834+03:00"
+    },
+    "A4": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "4407e49379c73864ba2063c67249909cb443ae0241550f1d40d04cc5220ee148",
+      "file": "368c15fd18e95e99c62008385e1516f61f09e07b05ef204376d59bd106de4523",
+      "elapsed": 22.3714,
+      "saved": "2026-12-16T23:58:20.303+03:00"
+    },
+    "A5": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "fdea50f55e6340dc6ef3801ad6ef81aad3d6f22dbe41fb7dbf1b79c44f7ae389",
+      "file": "0537799629c5facc7551619b330f323ab1d526eaac23f7bd061b0f86c08bcfd3",
+      "elapsed": 18.6479,
+      "saved": "2026-12-16T23:58:39.059+03:00"
+    },
+    "A6": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "d2c8ed9be90124ba955e75f32e292d8df931c619fd4ca62c1f1d262e83f45e96",
+      "file": "cbf73a3b5156b49326c63c9c64e293f415c8f7e48878c36e27eb30f0bba3a6ce",
+      "elapsed": 18.9293,
+      "saved": "2026-12-16T23:58:58.074+03:00"
+    },
+    "B1": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "264a4860dc8ad91fd7cd64a66d4f2bfd7ef5548e7d2b86a78c87a2ff5f649527",
+      "file": "91a437a972a15d02dbea5c6317b75ab05fac57d06dc2022467fc6663181283dd",
+      "elapsed": 18.5918,
+      "saved": "2026-12-16T23:59:16.773+03:00"
+    },
+    "B2": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "a7964478dec098b4ce807a8ea91be674e4820106d040379e72df209013381105",
+      "file": "a8d8875bdbafd662d5c762cfec16a50a32948959896b6b0647e1d259aeddd040",
+      "elapsed": 17.6456,
+      "saved": "2026-12-16T23:59:34.531+03:00"
+    },
+    "B3": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "06bb1d77718f92c7f18699831b84ac8414470fa75ae2f29b9ff241c6183ed549",
+      "file": "20e36121fb7e723c49b72504c95c68d7e684e8b36ccb3dfaa56383ccc903206f",
+      "elapsed": 18.0869,
+      "saved": "2026-12-16T23:59:52.711+03:00"
+    },
+    "B4": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "d75358128c695bea123911fb2e8135c400535ae3f5d4c65d0052836ab5c732af",
+      "file": "f4ae0d37fe1fd5bff4dc4789639de107b2d4486a6b29e4a86be4bc0476d5dbac",
+      "elapsed": 18.3797,
+      "saved": "2026-12-17T00:00:11.184+03:00"
+    },
+    "B5": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "787dcabb7c3146cf9cdffdecae6012b3b2da2f8c7d1fa3793f62a860a434838f",
+      "file": "e0ba49867c8dab930924cdff6242fb876bc7d7a50068c2374c5e7c7e3dc49f22",
+      "elapsed": 16.1395,
+      "saved": "2026-12-17T00:00:27.434+03:00"
+    },
+    "B6": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "bc6ab644cc5955169c59556af44abc6c237b5b77cf2fd12c6420bf6b53cfbb95",
+      "file": "ae26a314c9667ce903b35de8fa13c3daf8b69a63be86b04e779879edf0f9286e",
+      "elapsed": 17.5053,
+      "saved": "2026-12-17T00:00:45.021+03:00"
+    }
+  },
+  "scheduler": "EulerDiscreteScheduler",
+  "style_sha": "f638b820867c1894daf318d45c2adbad9faf72968b84973cac95b2977b65b6b1",
+  "crop": "53d44e33e3ca1e9baa4f125fff33bb78dc0bbb8b02e5e60bebbafbc67b90c48e",
+  "stylize": {
+    "size": 192,
+    "content_layer": "relu4_2",
+    "style_layers": [
+      "relu1_1",
+      "relu2_1",
+      "relu3_1",
+      "relu4_1",
+      "relu5_1"
+    ],
+    "ratio": 0.01,
+    "init": "content",
+    "steps": 40,
+    "color": "full",
+    "seed": 101,
+    "norm": true
+  },
+  "scale": 10000.0,
+  "optimizer": "LBFGS lr=1 history_size=50 strong_wolfe",
+  "unsharp": {
+    "amount": 1.0,
+    "sigma": 1.0
+  },
+  "vgg": "VGG19 IMAGENET1K_V1",
+  "styled": {
+    "A1": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "87b8010292f9ce75bf579afb0c6793b29a8929b23246c567b050d7745412f50a",
+      "file": "d3427a57a28a35bc38bff1a453a797a7b667e985ba94ff6b47800104d62fc045",
+      "elapsed": 13.0421,
+      "saved": "2026-12-17T00:01:24.719+03:00"
+    },
+    "A2": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "51d238a310d4620dcb84fbc24e70b21f56696ceb76ace4f0521f6d66ba44a4da",
+      "file": "9f744d7a47b6f0fbf0263a9b8f05e69b939ba326d897bb98a785256e65804c0a",
+      "elapsed": 12.8797,
+      "saved": "2026-12-17T00:01:37.647+03:00"
+    },
+    "A3": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "74ada555b8eed04ce5cf75b0bf2c0ad7a530ed4cb3cdca15debb2ccbbb5828f5",
+      "file": "0bdb4062a1f975723d11081d18a8795eecc7053cffa6e6e0b292a27f34d3c674",
+      "elapsed": 12.6882,
+      "saved": "2026-12-17T00:01:50.377+03:00"
+    },
+    "A4": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "3ff46bd7b68c8f855d47958b18702c970abe613bb4d7f0512bdc0ab40b401dc5",
+      "file": "bbf34f0526b92411d0f629c13d4c2baf6af0fcd07ab0802108fef23d1c898cb1",
+      "elapsed": 12.9436,
+      "saved": "2026-12-17T00:02:03.369+03:00"
+    },
+    "A5": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "13d2587790f85284da1bc4d2cf1f4763f3c6490de77540ec5ed5f7276fc15b10",
+      "file": "5e70690f9b53e1dfcb805f40e27ac47d4d70537e8a627ab867b14315e262b46f",
+      "elapsed": 13.4827,
+      "saved": "2026-12-17T00:02:16.895+03:00"
+    },
+    "A6": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "1114aafe48564e552c9b34e3bb0ae0e825152f0fca56f47695c4a0031c1210dd",
+      "file": "6ebc3471f3a40a118e5c4579514be8709e0b0d1f2ff1626798491893810c61df",
+      "elapsed": 13.8335,
+      "saved": "2026-12-17T00:02:30.771+03:00"
+    },
+    "B1": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "08326893cb1f76b59fd943c981eb6eb002dd1425f5e9c54a04eca68d88888174",
+      "file": "3bfef7def020ab990ca1c3706d6f7bcc53765707bb241832b887a6a1c8b92a3c",
+      "elapsed": 13.9101,
+      "saved": "2026-12-17T00:02:44.723+03:00"
+    },
+    "B2": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "17fff099d0915a5a9009f701788220b5d383c90d3c9b4ae76f5394b8d3ba97ca",
+      "file": "02f637755b2477182884287c4388546044545174653e5e88655bfc395bc33ab7",
+      "elapsed": 13.2733,
+      "saved": "2026-12-17T00:02:58.049+03:00"
+    },
+    "B3": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "b21f0632254dfb32e1373fd20595cb2e068a8588bb53455e4479f4f971ed24dc",
+      "file": "953f133b0a2e0655c7176574dde0e10f12a2e8bff5efa33327c4dbc6466dcdc4",
+      "elapsed": 13.2886,
+      "saved": "2026-12-17T00:03:11.379+03:00"
+    },
+    "B4": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "57ae41d60866843060b606a7994cfd568e8f4a68b1d0aedcb1d903ebc63b4e40",
+      "file": "7c52e2e0389781335ac9ffbaf77fbafe2a38fcb4fe663bd612506ee712e5fc50",
+      "elapsed": 12.879,
+      "saved": "2026-12-17T00:03:24.304+03:00"
+    },
+    "B5": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "1abf6c658344b4302e20a947159b9d1d61ef78779b440f5ef0a8f77894bafc59",
+      "file": "9d0efa28ad743995ea13ef324092e26740bad8dc66365b1d34c776f1d6c9e57d",
+      "elapsed": 12.5417,
+      "saved": "2026-12-17T00:03:36.890+03:00"
+    },
+    "B6": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "8730de272414b7480d56087d6be4ad686ffdf2e3aba3f7e268fc4d03012f7971",
+      "file": "873a3d3c1f5097b58b437841c086d1d1eee1b2fa2a2a5a910a48002e5982169f",
+      "elapsed": 12.6242,
+      "saved": "2026-12-17T00:03:49.557+03:00"
+    }
+  },
+  "final": {
+    "A1": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "b94bebf0c7d1dd30f39421f5b55a5d0b1f1a4af2a933217414e5b4f961a3f63c",
+      "file": "a9114b954fd4c27ffddfc8d293759fff3f8fe9bb9a46cd73c19429f03d88308b",
+      "elapsed": 0.0114,
+      "saved": "2026-12-17T00:01:24.741+03:00"
+    },
+    "A2": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "2d462c1215823e85d3805af1b077cff875de33b5d6f2f15999846920c83b65e3",
+      "file": "81ec68470c5f67d3368c351f284ebef3a62dedcb6b225508e137a485413c5711",
+      "elapsed": 0.0042,
+      "saved": "2026-12-17T00:01:37.662+03:00"
+    },
+    "A3": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "c8635045c5d222fc3b00ad68ac5e49ae1d55b4bf33fa4bb93669fb71c0a42d4c",
+      "file": "2e13a647569f551fb8e895c5f21b8cd0a68c306fe8590d716700cd00d475a010",
+      "elapsed": 0.0042,
+      "saved": "2026-12-17T00:01:50.393+03:00"
+    },
+    "A4": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "ae022f5b6d87c94ea837c24249b8b4296b11b0d0d2e96e549b27b5db09523da4",
+      "file": "d02da7750d913c64ce6092753f900b979d02362c43f223e71060236425872655",
+      "elapsed": 0.0052,
+      "saved": "2026-12-17T00:02:03.386+03:00"
+    },
+    "A5": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "573212c4c65e68dc06260dc754a0759160daf2e2e7cfd854d31fba71084129f5",
+      "file": "02a36c07fab0b651e393dac3d30169deb14d15555477b1c4bc5c2fe1f9ef9e78",
+      "elapsed": 0.0044,
+      "saved": "2026-12-17T00:02:16.912+03:00"
+    },
+    "A6": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "beb22cbf2b2d5807fb8e412c1f37c33acaf795da9b84d1b36a868eda4dae2207",
+      "file": "05b040593127eb7abddf362ee969a68ce9a2bb83a0b81253991eee2c25fcbb80",
+      "elapsed": 0.0046,
+      "saved": "2026-12-17T00:02:30.786+03:00"
+    },
+    "B1": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "b9f8213fb2201c8b3eeab08d8945455eea087710b14d66da7b9529090b42742d",
+      "file": "216382c7ecb3a0693415109a66fac5a8d17fc76b997da1d9ae29e172e18530cd",
+      "elapsed": 0.0057,
+      "saved": "2026-12-17T00:02:44.741+03:00"
+    },
+    "B2": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "5e48197f046b080a87242159265850a27329489bbd35df73322028adab938243",
+      "file": "3a88d9c5ee816632717d9e1b3ce860e70b116201c846fba9a1274b6718a69592",
+      "elapsed": 0.0049,
+      "saved": "2026-12-17T00:02:58.065+03:00"
+    },
+    "B3": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "953f0816a18c9ab7edae1e8d026ccb75b873fab44633c6f6bd7087b76299c8eb",
+      "file": "264c3528750732c30f295197c0e6191e1ed2be9f0ec6f8c00e88e3e6cdde48b1",
+      "elapsed": 0.0067,
+      "saved": "2026-12-17T00:03:11.398+03:00"
+    },
+    "B4": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "68701cdce523b78aa30368178e43c77fc14b490fbc5f072e026c512ee90e2ce2",
+      "file": "d08a69a7861943c01ee164f0920192ff35da843b7702461a6d52855910073b12",
+      "elapsed": 0.0064,
+      "saved": "2026-12-17T00:03:24.323+03:00"
+    },
+    "B5": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "0a1763461c834c1200c11c24d5958d5d80a6cf570694d2df41cf230091e79bc7",
+      "file": "99b1174ae6ab611f923e3cef5551da133dfbd23847ed278c68b75cf4285409df",
+      "elapsed": 0.0041,
+      "saved": "2026-12-17T00:03:36.905+03:00"
+    },
+    "B6": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "7529114c08c97715592467b423fe2ed7edfcef0177940b3f1b89e640dbfd4eb3",
+      "file": "0446cff26ee751ba050b40176bf5a91c0b67879f1b5672f3428d61331744f319",
+      "elapsed": 0.0056,
+      "saved": "2026-12-17T00:03:49.578+03:00"
+    }
+  },
+  "style_start": "2026-12-17T00:01:11.645+03:00"
+}

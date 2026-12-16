@@ -1,0 +1,1174 @@
+{
+  "variant": 13,
+  "customer": 3,
+  "question": 1,
+  "engee": "26.12.2-H1",
+  "marking": "Создано с применением ИИ. Powered by Stability AI.",
+  "protocol": "# Протокол ЛР 15–16, вариант 13\n\nЗафиксирован 16.12.2026 в 23:49:25 МСК (+0300) до генерации.\n\nШесть квадратных постеров залов научной выставки. ДНК, туманность с одним зондом, кристаллы под микроскопом, солнечные панели с ветряками, нейросеть, глобус с течениями. Единый мотив — созвездие узлов с белыми и голубыми линиями на тёмном фоне, без текста и логотипов. Одна картина для всей серии — «Звёздная ночь» Ван Гога.\n\nВопрос 1. Как способ написания запроса влияет на соответствие брифу? A — ответ на series_prompt(3) через json_to_prompt. B — выбранная студентом формула из примера «тема, полный бриф». Проверить схему, предмет и запреты до генерации. На каждую тему одна пара, seed по порядку 101–106. Обе серии без отбора. SD Turbo 512 × 512, один шаг, guidance 0. База ЛР 14, 192 × 192, α/β = 0,01, 40 итераций, затем нерезкое маскирование 1,0 и σ = 1,0. CPU float32, четыре потока на всех этапах.\n\nH1. Дословный бриф даст B преимущество минимум 2 пункта по среднему итоговому CLIP с брифом (B минус A). H2. Средний К1 у B будет выше минимум на 0,5 балла по двум оценщикам. H3. При полном повторе A1 совпадут SHA-256 финальных RGB. Сравнения описательные. Дополнительно измерить CLIP с брифом до обработки, CLIP с темой после, content_dist, style_dist, резкость и разнообразие до и после. Они не входят в балл приёмки.\n\nДва человека независимо оценивают 12 финалов в одном случайном порядке без названий серий и без обсуждения. Ключ хранится отдельно до проверки согласия.\n\nК1 (50 %). Соответствие брифу. 1 — ни фона, ни сети. 2 — только фон или отдельные точки. 3 — сеть фрагментарна либо фон светлый. 4 — на тёмном фоне различимы узлы и связи, есть отклонение в цвете или балансе. 5 — отчётливое созвездие, белые и голубые линии, уравновешенная композиция. При наличии текста или логотипа максимум 2.\n\nК2 (25 %). Единство манеры со «Звёздной ночью». 1 — нет сходства. 2 — только цветовое пятно. 3 — общая палитра или ритм мазков. 4 — оба признака узнаваемы, работа сочетается с остальными. 5 — связное движение мазков, световые акценты и палитра объединяют серию.\n\nК3 (25 %). Пригодность для зала. 1 — предмет потерян. 2 — тема угадывается с трудом. 3 — тема видна, но мешают сильные искажения. 4 — предмет читается, дефекты мелкие. 5 — тема ясна, заметных артефактов нет.\n\nРешение каждого оценщика — принять при (2К1 + К2 + К3) / 4 ≥ 4 без округления и К1, К3 ≥ 4. Общая невзвешенная κ Коэна по 12 бинарным парам. Если κ < 0,4 либо не определена, уточнить шкалу, повторить слепую оценку до раскрытия ключа и сохранить обе попытки.\n\nСерия допускается к выпуску при κ ≥ 0,4, принятии обоими не менее 5 из 6 одних и тех же работ, отсутствии текста и логотипов на всех шести и совпадении повтора. Из двух подходящих серий выбрать большую по среднему К1, при равенстве — по итоговому CLIP с брифом. Иначе доработать. Метрики не компенсируют нарушение обязательных условий. Выпуск означает учебные эскизы, не готовый тираж.\n",
+  "amendment": "# Изменение процедуры экспертной оценки\n\n17.12.2026, после получения двух человеческих бланков и до расшифровки. Первоначальный spec.md сохранён без изменений.\n\nПервый тур показал κ = −2/7. В соответствии с § 2.3 методических указаний признаки уточнены в artifacts/blind/round2.md. Фактический объём человеческой оценки ограничен одним туром с двумя участниками. Вместо повторного опроса людей проведён отдельный дополнительный опыт с двумя изолированными сессиями одной мультимодальной модели. Сессии получили один и тот же слепой лист, уточнённые шкалы и репродукцию. Они не получали ответы друг друга и баллы людей. Общая модель означает возможную зависимость ошибок.\n\nВычислить κ в каждой паре по исходной формуле. После фиксации обеих пар сопоставить номера с сериями только для описательного анализа. Низкое согласие людей и отсутствие обязательного повтора исключают подтверждение H2 по исходному протоколу и выпуск. Результаты ИИ не объединять с человеческими баллами. Для продолжения первоначальной процедуры после публикации ключа нужны новые оценщики, не видевшие размеченных серий, и новый слепой порядок.\n",
+  "clarifications": "# Уточнение шкал перед вторым туром\n\n17.12.2026, до расшифровки серий. Исходный протокол, изображения, порядок, веса 50 / 25 / 25, формула приёмки и порог κ остаются прежними. Каждый участник заново оценивает все 12 постеров самостоятельно. Не сверяйтесь с прошлой попыткой. Обсуждать оценки с другим участником не нужно.\n\nК1 (50 %). Смотрите на сеть. Узел — различимая точка, к которой сходятся линии. 1 — нет ни сети, ни тёмного фона. 2 — есть лишь фон или разрозненные точки. 3 — видны отдельные связи, но сеть фрагментарна либо фон светлый. 4 — на тёмном фоне явно видна связная сеть, есть отклонение в цвете или балансе. 5 — также видны белые и голубые линии, композиция уравновешена. Текст или логотип ограничивает К1 двумя баллами.\n\nК2 (25 %). Сравните с картиной и остальными постерами. 1 — сходства нет. 2 — совпадает лишь отдельное цветовое пятно. 3 — похожа общая палитра или ритм мазков. 4 — видны оба признака и постер сочетается с серией. 5 — дополнительно заметны связное движение мазков и световые акценты. Отдельные резкие края сами по себе не считаются мазками.\n\nК3 (25 %). Назовите тему по предмету, без исключения оставшихся вариантов. 1 — предмет не виден. 2 — тема лишь угадывается. 3 — тема узнаваема, но важная деталь отсутствует или сильно искажена. 4 — предмет и его отличительные детали читаются, дефекты небольшие. 5 — тема ясна, заметных дефектов нет. При оценке К3 не учитывайте цвет линий и сходство с картиной.\n\nОриентиры для К3 — две нити спирали ДНК, зонд на фоне туманности, грани кристаллов под увеличением, панели вместе с ветряками, сеть светящихся нейронов, глобус с линиями течений. Оценивайте то, что видно на отдельном постере. Два изображения одной темы могут получить одинаковый балл.\n",
+  "journal": "# Журнал работы с ИИ-ассистентом\n\n16 декабря 2026 г. Веб-интерфейс ChatGPT, два отдельных временных чата, режим по умолчанию. Точное имя модели в полученных ответах не указано. Обе записи относятся к варианту 13. Запросы и ответы находятся в artifacts/assistant. Сохранено всё содержимое блоков кода, без элементов интерфейса и Markdown-ограждений. Пробелы и отступы нормализованы.\n\n## 1. Запросы к генератору\n\n[Запрос](artifacts/assistant/request1.txt) сформирован функцией series_prompt(3). [Ответ](artifacts/assistant/answer1.json) содержит шесть объектов. Проверка lab09_llm.check_object и lab1516_lib.check_prompts дала шесть пустых списков нарушений. Дополнительно проверены порядок тем, тёмный фон и точное совпадение пары запретов text и logo во всех объектах. Люди не запрошены. Бриф 3 не содержит прямого запрета people.\n\nПринято с оговорками. В разрешённом списке отсутствует cyan. В палитре указан teal, а слова white и cyan сохранены в фоне и свете. Центрирование лишь один вариант баланса. Во втором объекте есть связи и один зонд, но узлы не названы. Слова science exhibition и poster не попали в тексты A. Исправлять после просмотра изображений нельзя. В серию вошли все шесть строк json_to_prompt без отбора.\n\n## 2. Расчёт согласованности\n\n[Запрос](artifacts/assistant/request2.txt) задаёт тип данных и частный случай единичного ожидаемого согласия. [Ответ](artifacts/assistant/answer2.py) проверен запуском tools/test_kappa.py. Перебраны 455 возможных таблиц 2 × 2 с суммой 12. Сопоставлены наблюдаемая и ожидаемая доли совпадений и κ по независимой формуле через четыре частоты. Два вырожденных случая возвращают None. Шесть некорректных наборов отклонены. Принято для расчёта по бинарным решениям. Преобразование трёх баллов в решение сделано отдельно по протоколу.\n\n## Итог за семестр\n\nВ ЛР9 все 45 объектов в девяти ответах прошли проверку, но совпадение стиля и композиции при повторах составило 26/30 для zero-shot и пошагового запроса и 28/30 для few-shot. В итоговой работе стабильность формата снова не гарантирует передачу смысла. Вместо общей просьбы об оценке согласия во второй записи указаны допустимые значения, ожидаемый результат и поведение при нулевом знаменателе. Это позволило написать проверяемый тест. При подготовке конвейера, проверок и текста также использовалась помощь ИИ. Выбор формулы B и оценки людей отделены от генерации. Решение о предъявлении работы и ответственность за её содержание остаются у студента.\n\n## Проверка порогового случая записи 2\n\n17 декабря на ответах двух ИИ-агентов функция вернула 0,39999999999999997. Отклонение от 0,4 меньше исходного допуска, но прямое сравнение с порогом изменило бы решение. В src/assessment.py проверка выполнена в точных рациональных числах по частотам. Перебор повторён с точной формулой для всех 455 таблиц, включая восемь с κ = 2/5. Исходный ответ оставлен в неизменном виде.\n\n## 3. Оценка первым ИИ-агентом\n\n17 декабря 2026 года. Первая изолированная сессия мультимодальной модели семейства GPT. [Запрос](artifacts/blind/ai/request.txt), [ответ](artifacts/blind/ai/r1.txt). Доступные входы — слепой лист, «Звёздная ночь» и уточнённые шкалы. Получены 12 троек и 12 пояснений. Проверены типы, диапазон, соответствие порядку, расчёт решений и наличие наблюдаемых признаков. Например, на постере № 7 полосы переднего плана действительно можно принять за дорогу. Приняты все баллы для вспомогательного анализа.\n\n## 4. Оценка вторым ИИ-агентом\n\n17 декабря 2026 года. Вторая сессия той же модели без общей истории с первой. [Запрос](artifacts/blind/ai/request.txt), [ответ](artifacts/blind/ai/r2.txt). Те же проверки. Агент назвал полосы на постере № 7 рядами панелей и высоко оценил читаемость темы. Это спорно. На постере № 3 агенты по-разному описали расположение связей. Полный ответ сохранён без исправления баллов. Совпадения моделей могут отражать общую предвзятость. Оба ответа используются отдельно от человеческих оценок.\n",
+  "rights": "# Реестр материалов, 17 декабря 2026 г.\n\n- **Картина.** Винсент Ван Гог, «Звёздная ночь», 1889. [Файл Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg), [сохранённая версия описания](https://commons.wikimedia.org/wiki/Special:PermanentLink/1305627165). Репродукция Google Arts & Culture. Карточка указывает PD-Art, PD-old-100-expired, Public Domain Mark 1.0. Использована копия 960 × 760 из ЛР14 с описанием происхождения. Статус воспроизведения в конкретной стране следует проверять отдельно при коммерческом применении.\n- **Постеры.** Создано с применением ИИ. Powered by Stability AI. [SD Turbo](https://huggingface.co/stabilityai/sd-turbo) и [лицензия закреплённой ревизии](https://huggingface.co/stabilityai/sd-turbo/blob/b261bac6fd2cf515557d5d0707481eafa0485ec2/LICENSE.md). Stability AI Community License Agreement от 05.07.2024, разделы 2 и 4, [копия](LICENSE_model.md). Некоммерческое учебное исследование. Выходы подчиняются ограничениям использования. Лицензия модели не подтверждает права на возможные чужие знаки или достоверность научных сюжетов.\n- **Измерительные модели.** [CLIP ViT-L/14](https://huggingface.co/openai/clip-vit-large-patch14) используется для исследования соответствия текста изображению. [Код CLIP](https://github.com/openai/CLIP/blob/main/LICENSE) — MIT. [VGG19 IMAGENET1K_V1](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.vgg19.html) для переноса и оценки. [Код torchvision](https://github.com/pytorch/vision/blob/main/LICENSE) — BSD 3-Clause. Условия кода не распространяются автоматически на обучающие наборы. Веса и наборы данных не распространяются.\n- **Задание и запросы.** Методические указания ЛР 15–16 и пять скриптов предоставлены преподавателем для курса. Бриф, темы и правило конкатенации взяты из них. Указание источника не означает присвоения открытой лицензии учебным материалам. Ответы ChatGPT переданы текстом с сохранением содержания, ограничения и проверки указаны в журнале. Участники оценки обозначены номерами, их персональные данные не собираются.\n",
+  "provenance": {
+    "teacher": {
+      "src/original/demo1516.py": "57bd9fe4b5f4988d1916f3d402e5b41a2285c960b93c691d9e58ba94fa6676fe",
+      "src/original/lab09_llm.py": "5eabb31fd8ba76f103020177acfb04cdb2127352cbddf22e67f2c0b4835abcb5",
+      "src/original/lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+      "src/original/lab1516_lib.py": "b7d37dbbf27d25f2631266653474ac96fc554c507d752dc1581b763234e48fd6",
+      "src/original/variants1516.py": "16961b4e1b72fa42cdb22f90cfe73acf34553f0c95596d93b7241381d7d1238f"
+    },
+    "initial_upload_sha256": "c8440ae83d77a41ed2acb22b6a309d9a2b82e20a72ae700636923cc7ab2d29e6",
+    "generation_prefix_bytes": 3266,
+    "generation_prefix_sha256": "809d16606c05c9a751660c8a1a79bb236b84765b4f2f5755d7c5db809f1cab98",
+    "full_experiment": "2edd7232169f008aed979168db0acd18ad6e6151b895631733abde37a103cdea",
+    "engee_export": "ec1ae379695435d13f700fae6ba4e6d0390f41a078bd7c23812c6c110fcfe0bb",
+    "style": "f638b820867c1894daf318d45c2adbad9faf72968b84973cac95b2977b65b6b1",
+    "source": "ЛР 14, artifacts/inputs, перенесена только репродукция стиля с карточкой. Новая генерация и стилизация в Engee 26.12.2-H1."
+  },
+  "original": {
+    "timestamp": "2012-11-01T03:59:29Z",
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/e/ea/20260302172528%21Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/960px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbwidth": 960,
+    "thumbheight": 760,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/archive/e/ea/20260302172528%21Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha1": "2893cf6b75ebec0445df3e03db2577b12e115ec3",
+    "title": "The Starry Night",
+    "author": "Vincent van Gogh",
+    "year": 1889,
+    "description": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "permanent_description": "https://commons.wikimedia.org/wiki/Special:PermanentLink/1305627165",
+    "rights": "PD-Art (PD-old-100-expired); CC Public Domain Mark 1.0",
+    "consulted": "2026-12-09",
+    "reproduction": "Google Arts & Culture",
+    "note": "Текущая 664-МБ ревизия превышает лимит сервера эскизов; взята 960-пиксельная копия архивной ревизии той же страницы."
+  },
+  "pipeline": {
+    "started": "2026-12-16T23:56:33.268+03:00",
+    "spec": "3ffb90c9e51ab6949fe937d780ea5441f58b649b331b24a2233d73e15581fb22",
+    "env": {
+      "python": "3.11.11",
+      "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.35",
+      "device": "cpu",
+      "threads": 4,
+      "dtype": "float32",
+      "versions": {
+        "torch": "2.4.1+cpu",
+        "torchvision": "0.19.1+cpu",
+        "diffusers": "0.32.2",
+        "transformers": "4.57.6",
+        "numpy": "2.1.3",
+        "Pillow": "11.1.0",
+        "safetensors": "0.8.0",
+        "huggingface-hub": "0.36.2"
+      }
+    },
+    "client": {
+      "brief": "poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "style": "style_vangogh.jpg",
+      "themes": [
+        "a DNA double helix",
+        "a nebula with a lone space probe",
+        "crystals under a microscope",
+        "solar panels and wind turbines",
+        "a neural network of glowing nodes",
+        "a globe with ocean currents"
+      ]
+    },
+    "variant": 13,
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "guidance": 0,
+    "steps": 1,
+    "size": 512,
+    "origin": {
+      "A": "ChatGPT, series_prompt(3), json_to_prompt",
+      "B": "Выбор студента: тема + полный бриф, по demo1516.py"
+    },
+    "prompts": {
+      "A": [
+        "DNA double helix formed by connected constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+        "Abstract constellation nebula with a lone space probe, Dark cosmic background with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+        "Microscopic crystals formed by interconnected geometric constellation nodes, Dark microscopic field with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+        "Solar panels and wind turbines formed by connected nodes, Dark abstract landscape with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+        "Neural network of glowing interconnected constellation nodes, Dark abstract space with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+        "Geometric globe with ocean currents connecting constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo"
+      ],
+      "B": [
+        "a DNA double helix, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+        "a nebula with a lone space probe, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+        "crystals under a microscope, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+        "solar panels and wind turbines, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+        "a neural network of glowing nodes, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+        "a globe with ocean currents, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo"
+      ]
+    },
+    "raw": {
+      "A1": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9",
+        "file": "270a482a83e32767fcba7df1f920ef317abd1016f3d0ad246ce8218a6dc45f06",
+        "elapsed": 19.0546,
+        "saved": "2026-12-16T23:57:18.860+03:00"
+      },
+      "A2": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "c4b08a53fd20602d9263f94d878313329b8d8475bbbb3a97521c523b2aa269a6",
+        "file": "f2a0017e28bc7ca980488504976ca87c08a8b2b190fbbf5fe7ab82a8f91dae18",
+        "elapsed": 20.1133,
+        "saved": "2026-12-16T23:57:39.086+03:00"
+      },
+      "A3": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "51e6cb31850480b09a6b9b4db3d5afd4f522890d3afdbcc28416a36d8f8c5e80",
+        "file": "74d92adae86cbae65d5a6354a5dabe1c0efc46573912bb17bd8b02f61c57e69b",
+        "elapsed": 18.6696,
+        "saved": "2026-12-16T23:57:57.834+03:00"
+      },
+      "A4": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "4407e49379c73864ba2063c67249909cb443ae0241550f1d40d04cc5220ee148",
+        "file": "368c15fd18e95e99c62008385e1516f61f09e07b05ef204376d59bd106de4523",
+        "elapsed": 22.3714,
+        "saved": "2026-12-16T23:58:20.303+03:00"
+      },
+      "A5": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "fdea50f55e6340dc6ef3801ad6ef81aad3d6f22dbe41fb7dbf1b79c44f7ae389",
+        "file": "0537799629c5facc7551619b330f323ab1d526eaac23f7bd061b0f86c08bcfd3",
+        "elapsed": 18.6479,
+        "saved": "2026-12-16T23:58:39.059+03:00"
+      },
+      "A6": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "d2c8ed9be90124ba955e75f32e292d8df931c619fd4ca62c1f1d262e83f45e96",
+        "file": "cbf73a3b5156b49326c63c9c64e293f415c8f7e48878c36e27eb30f0bba3a6ce",
+        "elapsed": 18.9293,
+        "saved": "2026-12-16T23:58:58.074+03:00"
+      },
+      "B1": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "264a4860dc8ad91fd7cd64a66d4f2bfd7ef5548e7d2b86a78c87a2ff5f649527",
+        "file": "91a437a972a15d02dbea5c6317b75ab05fac57d06dc2022467fc6663181283dd",
+        "elapsed": 18.5918,
+        "saved": "2026-12-16T23:59:16.773+03:00"
+      },
+      "B2": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "a7964478dec098b4ce807a8ea91be674e4820106d040379e72df209013381105",
+        "file": "a8d8875bdbafd662d5c762cfec16a50a32948959896b6b0647e1d259aeddd040",
+        "elapsed": 17.6456,
+        "saved": "2026-12-16T23:59:34.531+03:00"
+      },
+      "B3": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "06bb1d77718f92c7f18699831b84ac8414470fa75ae2f29b9ff241c6183ed549",
+        "file": "20e36121fb7e723c49b72504c95c68d7e684e8b36ccb3dfaa56383ccc903206f",
+        "elapsed": 18.0869,
+        "saved": "2026-12-16T23:59:52.711+03:00"
+      },
+      "B4": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "d75358128c695bea123911fb2e8135c400535ae3f5d4c65d0052836ab5c732af",
+        "file": "f4ae0d37fe1fd5bff4dc4789639de107b2d4486a6b29e4a86be4bc0476d5dbac",
+        "elapsed": 18.3797,
+        "saved": "2026-12-17T00:00:11.184+03:00"
+      },
+      "B5": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "787dcabb7c3146cf9cdffdecae6012b3b2da2f8c7d1fa3793f62a860a434838f",
+        "file": "e0ba49867c8dab930924cdff6242fb876bc7d7a50068c2374c5e7c7e3dc49f22",
+        "elapsed": 16.1395,
+        "saved": "2026-12-17T00:00:27.434+03:00"
+      },
+      "B6": {
+        "size": [
+          512,
+          512
+        ],
+        "rgb": "bc6ab644cc5955169c59556af44abc6c237b5b77cf2fd12c6420bf6b53cfbb95",
+        "file": "ae26a314c9667ce903b35de8fa13c3daf8b69a63be86b04e779879edf0f9286e",
+        "elapsed": 17.5053,
+        "saved": "2026-12-17T00:00:45.021+03:00"
+      }
+    },
+    "scheduler": "EulerDiscreteScheduler",
+    "style_sha": "f638b820867c1894daf318d45c2adbad9faf72968b84973cac95b2977b65b6b1",
+    "crop": "53d44e33e3ca1e9baa4f125fff33bb78dc0bbb8b02e5e60bebbafbc67b90c48e",
+    "stylize": {
+      "size": 192,
+      "content_layer": "relu4_2",
+      "style_layers": [
+        "relu1_1",
+        "relu2_1",
+        "relu3_1",
+        "relu4_1",
+        "relu5_1"
+      ],
+      "ratio": 0.01,
+      "init": "content",
+      "steps": 40,
+      "color": "full",
+      "seed": 101,
+      "norm": true
+    },
+    "scale": 10000.0,
+    "optimizer": "LBFGS lr=1 history_size=50 strong_wolfe",
+    "unsharp": {
+      "amount": 1.0,
+      "sigma": 1.0
+    },
+    "vgg": "VGG19 IMAGENET1K_V1",
+    "styled": {
+      "A1": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "87b8010292f9ce75bf579afb0c6793b29a8929b23246c567b050d7745412f50a",
+        "file": "d3427a57a28a35bc38bff1a453a797a7b667e985ba94ff6b47800104d62fc045",
+        "elapsed": 13.0421,
+        "saved": "2026-12-17T00:01:24.719+03:00"
+      },
+      "A2": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "51d238a310d4620dcb84fbc24e70b21f56696ceb76ace4f0521f6d66ba44a4da",
+        "file": "9f744d7a47b6f0fbf0263a9b8f05e69b939ba326d897bb98a785256e65804c0a",
+        "elapsed": 12.8797,
+        "saved": "2026-12-17T00:01:37.647+03:00"
+      },
+      "A3": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "74ada555b8eed04ce5cf75b0bf2c0ad7a530ed4cb3cdca15debb2ccbbb5828f5",
+        "file": "0bdb4062a1f975723d11081d18a8795eecc7053cffa6e6e0b292a27f34d3c674",
+        "elapsed": 12.6882,
+        "saved": "2026-12-17T00:01:50.377+03:00"
+      },
+      "A4": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "3ff46bd7b68c8f855d47958b18702c970abe613bb4d7f0512bdc0ab40b401dc5",
+        "file": "bbf34f0526b92411d0f629c13d4c2baf6af0fcd07ab0802108fef23d1c898cb1",
+        "elapsed": 12.9436,
+        "saved": "2026-12-17T00:02:03.369+03:00"
+      },
+      "A5": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "13d2587790f85284da1bc4d2cf1f4763f3c6490de77540ec5ed5f7276fc15b10",
+        "file": "5e70690f9b53e1dfcb805f40e27ac47d4d70537e8a627ab867b14315e262b46f",
+        "elapsed": 13.4827,
+        "saved": "2026-12-17T00:02:16.895+03:00"
+      },
+      "A6": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "1114aafe48564e552c9b34e3bb0ae0e825152f0fca56f47695c4a0031c1210dd",
+        "file": "6ebc3471f3a40a118e5c4579514be8709e0b0d1f2ff1626798491893810c61df",
+        "elapsed": 13.8335,
+        "saved": "2026-12-17T00:02:30.771+03:00"
+      },
+      "B1": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "08326893cb1f76b59fd943c981eb6eb002dd1425f5e9c54a04eca68d88888174",
+        "file": "3bfef7def020ab990ca1c3706d6f7bcc53765707bb241832b887a6a1c8b92a3c",
+        "elapsed": 13.9101,
+        "saved": "2026-12-17T00:02:44.723+03:00"
+      },
+      "B2": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "17fff099d0915a5a9009f701788220b5d383c90d3c9b4ae76f5394b8d3ba97ca",
+        "file": "02f637755b2477182884287c4388546044545174653e5e88655bfc395bc33ab7",
+        "elapsed": 13.2733,
+        "saved": "2026-12-17T00:02:58.049+03:00"
+      },
+      "B3": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "b21f0632254dfb32e1373fd20595cb2e068a8588bb53455e4479f4f971ed24dc",
+        "file": "953f133b0a2e0655c7176574dde0e10f12a2e8bff5efa33327c4dbc6466dcdc4",
+        "elapsed": 13.2886,
+        "saved": "2026-12-17T00:03:11.379+03:00"
+      },
+      "B4": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "57ae41d60866843060b606a7994cfd568e8f4a68b1d0aedcb1d903ebc63b4e40",
+        "file": "7c52e2e0389781335ac9ffbaf77fbafe2a38fcb4fe663bd612506ee712e5fc50",
+        "elapsed": 12.879,
+        "saved": "2026-12-17T00:03:24.304+03:00"
+      },
+      "B5": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "1abf6c658344b4302e20a947159b9d1d61ef78779b440f5ef0a8f77894bafc59",
+        "file": "9d0efa28ad743995ea13ef324092e26740bad8dc66365b1d34c776f1d6c9e57d",
+        "elapsed": 12.5417,
+        "saved": "2026-12-17T00:03:36.890+03:00"
+      },
+      "B6": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "8730de272414b7480d56087d6be4ad686ffdf2e3aba3f7e268fc4d03012f7971",
+        "file": "873a3d3c1f5097b58b437841c086d1d1eee1b2fa2a2a5a910a48002e5982169f",
+        "elapsed": 12.6242,
+        "saved": "2026-12-17T00:03:49.557+03:00"
+      }
+    },
+    "final": {
+      "A1": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "b94bebf0c7d1dd30f39421f5b55a5d0b1f1a4af2a933217414e5b4f961a3f63c",
+        "file": "a9114b954fd4c27ffddfc8d293759fff3f8fe9bb9a46cd73c19429f03d88308b",
+        "elapsed": 0.0114,
+        "saved": "2026-12-17T00:01:24.741+03:00"
+      },
+      "A2": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "2d462c1215823e85d3805af1b077cff875de33b5d6f2f15999846920c83b65e3",
+        "file": "81ec68470c5f67d3368c351f284ebef3a62dedcb6b225508e137a485413c5711",
+        "elapsed": 0.0042,
+        "saved": "2026-12-17T00:01:37.662+03:00"
+      },
+      "A3": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "c8635045c5d222fc3b00ad68ac5e49ae1d55b4bf33fa4bb93669fb71c0a42d4c",
+        "file": "2e13a647569f551fb8e895c5f21b8cd0a68c306fe8590d716700cd00d475a010",
+        "elapsed": 0.0042,
+        "saved": "2026-12-17T00:01:50.393+03:00"
+      },
+      "A4": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "ae022f5b6d87c94ea837c24249b8b4296b11b0d0d2e96e549b27b5db09523da4",
+        "file": "d02da7750d913c64ce6092753f900b979d02362c43f223e71060236425872655",
+        "elapsed": 0.0052,
+        "saved": "2026-12-17T00:02:03.386+03:00"
+      },
+      "A5": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "573212c4c65e68dc06260dc754a0759160daf2e2e7cfd854d31fba71084129f5",
+        "file": "02a36c07fab0b651e393dac3d30169deb14d15555477b1c4bc5c2fe1f9ef9e78",
+        "elapsed": 0.0044,
+        "saved": "2026-12-17T00:02:16.912+03:00"
+      },
+      "A6": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "beb22cbf2b2d5807fb8e412c1f37c33acaf795da9b84d1b36a868eda4dae2207",
+        "file": "05b040593127eb7abddf362ee969a68ce9a2bb83a0b81253991eee2c25fcbb80",
+        "elapsed": 0.0046,
+        "saved": "2026-12-17T00:02:30.786+03:00"
+      },
+      "B1": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "b9f8213fb2201c8b3eeab08d8945455eea087710b14d66da7b9529090b42742d",
+        "file": "216382c7ecb3a0693415109a66fac5a8d17fc76b997da1d9ae29e172e18530cd",
+        "elapsed": 0.0057,
+        "saved": "2026-12-17T00:02:44.741+03:00"
+      },
+      "B2": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "5e48197f046b080a87242159265850a27329489bbd35df73322028adab938243",
+        "file": "3a88d9c5ee816632717d9e1b3ce860e70b116201c846fba9a1274b6718a69592",
+        "elapsed": 0.0049,
+        "saved": "2026-12-17T00:02:58.065+03:00"
+      },
+      "B3": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "953f0816a18c9ab7edae1e8d026ccb75b873fab44633c6f6bd7087b76299c8eb",
+        "file": "264c3528750732c30f295197c0e6191e1ed2be9f0ec6f8c00e88e3e6cdde48b1",
+        "elapsed": 0.0067,
+        "saved": "2026-12-17T00:03:11.398+03:00"
+      },
+      "B4": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "68701cdce523b78aa30368178e43c77fc14b490fbc5f072e026c512ee90e2ce2",
+        "file": "d08a69a7861943c01ee164f0920192ff35da843b7702461a6d52855910073b12",
+        "elapsed": 0.0064,
+        "saved": "2026-12-17T00:03:24.323+03:00"
+      },
+      "B5": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "0a1763461c834c1200c11c24d5958d5d80a6cf570694d2df41cf230091e79bc7",
+        "file": "99b1174ae6ab611f923e3cef5551da133dfbd23847ed278c68b75cf4285409df",
+        "elapsed": 0.0041,
+        "saved": "2026-12-17T00:03:36.905+03:00"
+      },
+      "B6": {
+        "size": [
+          192,
+          192
+        ],
+        "rgb": "7529114c08c97715592467b423fe2ed7edfcef0177940b3f1b89e640dbfd4eb3",
+        "file": "0446cff26ee751ba050b40176bf5a91c0b67879f1b5672f3428d61331744f319",
+        "elapsed": 0.0056,
+        "saved": "2026-12-17T00:03:49.578+03:00"
+      }
+    },
+    "style_start": "2026-12-17T00:01:11.645+03:00"
+  },
+  "automatic": {
+    "clip": "openai/clip-vit-large-patch14",
+    "clip_rev": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "rows": {
+      "A1": {
+        "raw": 18.66261065006256,
+        "final": 20.257286727428436,
+        "theme": 19.947348535060883,
+        "content_dist": 0.5975,
+        "style_dist": 1.2908,
+        "ssim": 0.7685,
+        "color_dist": 0.0395,
+        "edge": 0.11221437901258469
+      },
+      "A2": {
+        "raw": 22.992020845413208,
+        "final": 22.910812497138977,
+        "theme": 21.691131591796875,
+        "content_dist": 0.8346,
+        "style_dist": 0.8101,
+        "ssim": 0.5274,
+        "color_dist": 0.0384,
+        "edge": 0.068463034927845
+      },
+      "A3": {
+        "raw": 21.337780356407166,
+        "final": 21.105532348155975,
+        "theme": 20.363298058509827,
+        "content_dist": 0.6262,
+        "style_dist": 1.2793,
+        "ssim": 0.8039,
+        "color_dist": 0.049,
+        "edge": 0.11671242117881775
+      },
+      "A4": {
+        "raw": 13.571824133396149,
+        "final": 16.04072004556656,
+        "theme": 23.215176165103912,
+        "content_dist": 0.6268,
+        "style_dist": 1.1037,
+        "ssim": 0.6576,
+        "color_dist": 0.0241,
+        "edge": 0.09164991974830627
+      },
+      "A5": {
+        "raw": 21.352705359458923,
+        "final": 21.25522494316101,
+        "theme": 26.251965761184692,
+        "content_dist": 0.6759,
+        "style_dist": 1.2329,
+        "ssim": 0.737,
+        "color_dist": 0.0649,
+        "edge": 0.11294932663440704
+      },
+      "A6": {
+        "raw": 18.893635272979736,
+        "final": 16.8330118060112,
+        "theme": 16.483718156814575,
+        "content_dist": 0.6279,
+        "style_dist": 1.2678,
+        "ssim": 0.8301,
+        "color_dist": 0.0274,
+        "edge": 0.1185227558016777
+      },
+      "B1": {
+        "raw": 22.267496585845947,
+        "final": 21.58220261335373,
+        "theme": 19.562309980392456,
+        "content_dist": 0.6052,
+        "style_dist": 1.2648,
+        "ssim": 0.7472,
+        "color_dist": 0.0242,
+        "edge": 0.11256294697523117
+      },
+      "B2": {
+        "raw": 21.40493541955948,
+        "final": 20.826876163482666,
+        "theme": 23.380596935749054,
+        "content_dist": 0.8194,
+        "style_dist": 0.8259,
+        "ssim": 0.5494,
+        "color_dist": 0.0225,
+        "edge": 0.07025153934955597
+      },
+      "B3": {
+        "raw": 21.934178471565247,
+        "final": 23.24633151292801,
+        "theme": 18.784096837043762,
+        "content_dist": 0.6326,
+        "style_dist": 1.2104,
+        "ssim": 0.7763,
+        "color_dist": 0.0075,
+        "edge": 0.10833362489938736
+      },
+      "B4": {
+        "raw": 15.356028079986572,
+        "final": 20.493578910827637,
+        "theme": 27.157267928123474,
+        "content_dist": 0.562,
+        "style_dist": 1.0456,
+        "ssim": 0.6774,
+        "color_dist": 0.0241,
+        "edge": 0.08855409175157547
+      },
+      "B5": {
+        "raw": 20.602644979953766,
+        "final": 20.04764974117279,
+        "theme": 25.01867115497589,
+        "content_dist": 0.6302,
+        "style_dist": 1.2444,
+        "ssim": 0.7423,
+        "color_dist": 0.0702,
+        "edge": 0.1130073294043541
+      },
+      "B6": {
+        "raw": 16.569289565086365,
+        "final": 21.442660689353943,
+        "theme": 20.797233283519745,
+        "content_dist": 0.6438,
+        "style_dist": 1.1213,
+        "ssim": 0.7627,
+        "color_dist": 0.0538,
+        "edge": 0.09969441592693329
+      }
+    },
+    "diversity": {
+      "A": {
+        "raw": 0.1228460893034935,
+        "final": 0.1518053114414215
+      },
+      "B": {
+        "raw": 0.13771753013134003,
+        "final": 0.17129693925380707
+      }
+    },
+    "finished": "2026-12-17T00:05:31.945+03:00"
+  },
+  "repeat": {
+    "start": "2026-12-17T00:03:57.627+03:00",
+    "env": {
+      "python": "3.11.11",
+      "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.35",
+      "device": "cpu",
+      "threads": 4,
+      "dtype": "float32",
+      "versions": {
+        "torch": "2.4.1+cpu",
+        "torchvision": "0.19.1+cpu",
+        "diffusers": "0.32.2",
+        "transformers": "4.57.6",
+        "numpy": "2.1.3",
+        "Pillow": "11.1.0",
+        "safetensors": "0.8.0",
+        "huggingface-hub": "0.36.2"
+      }
+    },
+    "raw": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9",
+      "file": "270a482a83e32767fcba7df1f920ef317abd1016f3d0ad246ce8218a6dc45f06",
+      "elapsed": 16.0374,
+      "saved": "2026-12-17T00:04:35.630+03:00"
+    },
+    "styled": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "87b8010292f9ce75bf579afb0c6793b29a8929b23246c567b050d7745412f50a",
+      "file": "d3427a57a28a35bc38bff1a453a797a7b667e985ba94ff6b47800104d62fc045",
+      "elapsed": 9.5102,
+      "saved": "2026-12-17T00:04:48.097+03:00"
+    },
+    "final": {
+      "size": [
+        192,
+        192
+      ],
+      "rgb": "b94bebf0c7d1dd30f39421f5b55a5d0b1f1a4af2a933217414e5b4f961a3f63c",
+      "file": "a9114b954fd4c27ffddfc8d293759fff3f8fe9bb9a46cd73c19429f03d88308b",
+      "elapsed": 0.0044,
+      "saved": "2026-12-17T00:04:48.110+03:00"
+    },
+    "equal": {
+      "raw": true,
+      "styled": true,
+      "final": true
+    },
+    "end": "2026-12-17T00:04:48.110+03:00"
+  },
+  "human": {
+    "scores": {
+      "r1": [
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "r2": [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          5
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          5
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ]
+    },
+    "weighted": {
+      "r1": [
+        3.0,
+        3.75,
+        4.0,
+        4.25,
+        2.75,
+        3.0,
+        3.5,
+        3.25,
+        3.5,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "r2": [
+        3.25,
+        4.5,
+        4.0,
+        3.25,
+        3.0,
+        3.75,
+        4.75,
+        3.25,
+        5.0,
+        3.5,
+        3.75,
+        4.0
+      ]
+    },
+    "decisions": {
+      "r1": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r2": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "counts": {
+      "11": 0,
+      "10": 2,
+      "01": 4,
+      "00": 6
+    },
+    "po": 0.5,
+    "pe": 0.6111111111111112,
+    "kappa_raw": -0.28571428571428586,
+    "kappa_exact": "-2/7",
+    "kappa": -0.2857142857142857,
+    "agreement_threshold_met": false,
+    "series": {
+      "A": {
+        "means": [
+          3.5,
+          3,
+          3.0833333333333335
+        ],
+        "weighted_mean": 3.2708333333333335,
+        "accepted": []
+      },
+      "B": {
+        "means": [
+          3.6666666666666665,
+          3.4166666666666665,
+          3.5
+        ],
+        "weighted_mean": 3.5625,
+        "accepted": []
+      }
+    },
+    "delta_k1": 0.16666666666666652
+  },
+  "ai": {
+    "scores": {
+      "r1": [
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          2,
+          5,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ],
+      "r2": [
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          4,
+          5,
+          4
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "weighted": {
+      "r1": [
+        3.75,
+        4.75,
+        4.0,
+        4.25,
+        4.25,
+        3.5,
+        3.0,
+        4.5,
+        3.25,
+        4.0,
+        4.25,
+        3.5
+      ],
+      "r2": [
+        4.0,
+        4.75,
+        4.25,
+        4.0,
+        4.5,
+        3.75,
+        4.0,
+        4.25,
+        3.5,
+        4.0,
+        4.25,
+        3.75
+      ]
+    },
+    "decisions": {
+      "r1": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "r2": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "counts": {
+      "11": 2,
+      "10": 1,
+      "01": 2,
+      "00": 7
+    },
+    "po": 0.75,
+    "pe": 0.5833333333333334,
+    "kappa_raw": 0.39999999999999997,
+    "kappa_exact": "2/5",
+    "kappa": 0.4,
+    "agreement_threshold_met": true,
+    "series": {
+      "A": {
+        "means": [
+          4.25,
+          4,
+          3.3333333333333335
+        ],
+        "weighted_mean": 3.9583333333333335,
+        "accepted": [
+          "A2"
+        ]
+      },
+      "B": {
+        "means": [
+          4.25,
+          4.166666666666667,
+          3.5
+        ],
+        "weighted_mean": 4.041666666666667,
+        "accepted": [
+          "B6"
+        ]
+      }
+    },
+    "delta_k1": 0.0
+  },
+  "key": {
+    "seed": 238649610969751,
+    "order": [
+      "A1",
+      "B6",
+      "B2",
+      "A2",
+      "B3",
+      "B5",
+      "A4",
+      "A3",
+      "B4",
+      "B1",
+      "A6",
+      "A5"
+    ]
+  },
+  "visual_check": "На 12 финалах при просмотре не выявлено читаемого текста или логотипов.",
+  "hypotheses": {
+    "H1": false,
+    "H2": null,
+    "H3": true,
+    "delta_clip": 1.5394518772761028,
+    "delta_k1": 0.16666666666666652,
+    "H2_note": "Только описательное сравнение. Согласие людей ниже порога, повтор людьми не проводился."
+  },
+  "decision": "Обе серии отправить на доработку."
+}

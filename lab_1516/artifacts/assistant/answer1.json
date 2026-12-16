@@ -1,0 +1,98 @@
+[
+  {
+    "subject": "DNA double helix formed by connected constellation nodes",
+    "setting": "Dark abstract background with white and cyan lines",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  },
+  {
+    "subject": "Abstract constellation nebula with a lone space probe",
+    "setting": "Dark cosmic background with white and cyan connections",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  },
+  {
+    "subject": "Microscopic crystals formed by interconnected geometric constellation nodes",
+    "setting": "Dark microscopic field with white and cyan lines",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  },
+  {
+    "subject": "Solar panels and wind turbines formed by connected nodes",
+    "setting": "Dark abstract landscape with white and cyan lines",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  },
+  {
+    "subject": "Neural network of glowing interconnected constellation nodes",
+    "setting": "Dark abstract space with white and cyan connections",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  },
+  {
+    "subject": "Geometric globe with ocean currents connecting constellation nodes",
+    "setting": "Dark abstract background with white and cyan lines",
+    "style": "minimal geometric",
+    "lighting": "Soft cyan and white glow",
+    "palette": [
+      "black",
+      "white",
+      "teal"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "text",
+      "logo"
+    ]
+  }
+]

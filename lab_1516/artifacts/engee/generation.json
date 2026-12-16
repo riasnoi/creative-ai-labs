@@ -1,0 +1,192 @@
+{
+  "started": "2026-12-16T23:56:33.268+03:00",
+  "spec": "3ffb90c9e51ab6949fe937d780ea5441f58b649b331b24a2233d73e15581fb22",
+  "env": {
+    "python": "3.11.11",
+    "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.35",
+    "device": "cpu",
+    "threads": 4,
+    "dtype": "float32",
+    "versions": {
+      "torch": "2.4.1+cpu",
+      "torchvision": "0.19.1+cpu",
+      "diffusers": "0.32.2",
+      "transformers": "4.57.6",
+      "numpy": "2.1.3",
+      "Pillow": "11.1.0",
+      "safetensors": "0.8.0",
+      "huggingface-hub": "0.36.2"
+    }
+  },
+  "client": {
+    "brief": "poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+    "style": "style_vangogh.jpg",
+    "themes": [
+      "a DNA double helix",
+      "a nebula with a lone space probe",
+      "crystals under a microscope",
+      "solar panels and wind turbines",
+      "a neural network of glowing nodes",
+      "a globe with ocean currents"
+    ]
+  },
+  "variant": 13,
+  "model": "stabilityai/sd-turbo",
+  "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "guidance": 0,
+  "steps": 1,
+  "size": 512,
+  "origin": {
+    "A": "ChatGPT, series_prompt(3), json_to_prompt",
+    "B": "Выбор студента: тема + полный бриф, по demo1516.py"
+  },
+  "prompts": {
+    "A": [
+      "DNA double helix formed by connected constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Abstract constellation nebula with a lone space probe, Dark cosmic background with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Microscopic crystals formed by interconnected geometric constellation nodes, Dark microscopic field with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Solar panels and wind turbines formed by connected nodes, Dark abstract landscape with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Neural network of glowing interconnected constellation nodes, Dark abstract space with white and cyan connections, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo",
+      "Geometric globe with ocean currents connecting constellation nodes, Dark abstract background with white and cyan lines, minimal geometric, Soft cyan and white glow, black and white and teal colors, centered composition, no text, no logo"
+    ],
+    "B": [
+      "a DNA double helix, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a nebula with a lone space probe, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "crystals under a microscope, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "solar panels and wind turbines, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a neural network of glowing nodes, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo",
+      "a globe with ocean currents, poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo"
+    ]
+  },
+  "raw": {
+    "A1": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9",
+      "file": "270a482a83e32767fcba7df1f920ef317abd1016f3d0ad246ce8218a6dc45f06",
+      "elapsed": 19.0546,
+      "saved": "2026-12-16T23:57:18.860+03:00"
+    },
+    "A2": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "c4b08a53fd20602d9263f94d878313329b8d8475bbbb3a97521c523b2aa269a6",
+      "file": "f2a0017e28bc7ca980488504976ca87c08a8b2b190fbbf5fe7ab82a8f91dae18",
+      "elapsed": 20.1133,
+      "saved": "2026-12-16T23:57:39.086+03:00"
+    },
+    "A3": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "51e6cb31850480b09a6b9b4db3d5afd4f522890d3afdbcc28416a36d8f8c5e80",
+      "file": "74d92adae86cbae65d5a6354a5dabe1c0efc46573912bb17bd8b02f61c57e69b",
+      "elapsed": 18.6696,
+      "saved": "2026-12-16T23:57:57.834+03:00"
+    },
+    "A4": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "4407e49379c73864ba2063c67249909cb443ae0241550f1d40d04cc5220ee148",
+      "file": "368c15fd18e95e99c62008385e1516f61f09e07b05ef204376d59bd106de4523",
+      "elapsed": 22.3714,
+      "saved": "2026-12-16T23:58:20.303+03:00"
+    },
+    "A5": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "fdea50f55e6340dc6ef3801ad6ef81aad3d6f22dbe41fb7dbf1b79c44f7ae389",
+      "file": "0537799629c5facc7551619b330f323ab1d526eaac23f7bd061b0f86c08bcfd3",
+      "elapsed": 18.6479,
+      "saved": "2026-12-16T23:58:39.059+03:00"
+    },
+    "A6": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "d2c8ed9be90124ba955e75f32e292d8df931c619fd4ca62c1f1d262e83f45e96",
+      "file": "cbf73a3b5156b49326c63c9c64e293f415c8f7e48878c36e27eb30f0bba3a6ce",
+      "elapsed": 18.9293,
+      "saved": "2026-12-16T23:58:58.074+03:00"
+    },
+    "B1": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "264a4860dc8ad91fd7cd64a66d4f2bfd7ef5548e7d2b86a78c87a2ff5f649527",
+      "file": "91a437a972a15d02dbea5c6317b75ab05fac57d06dc2022467fc6663181283dd",
+      "elapsed": 18.5918,
+      "saved": "2026-12-16T23:59:16.773+03:00"
+    },
+    "B2": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "a7964478dec098b4ce807a8ea91be674e4820106d040379e72df209013381105",
+      "file": "a8d8875bdbafd662d5c762cfec16a50a32948959896b6b0647e1d259aeddd040",
+      "elapsed": 17.6456,
+      "saved": "2026-12-16T23:59:34.531+03:00"
+    },
+    "B3": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "06bb1d77718f92c7f18699831b84ac8414470fa75ae2f29b9ff241c6183ed549",
+      "file": "20e36121fb7e723c49b72504c95c68d7e684e8b36ccb3dfaa56383ccc903206f",
+      "elapsed": 18.0869,
+      "saved": "2026-12-16T23:59:52.711+03:00"
+    },
+    "B4": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "d75358128c695bea123911fb2e8135c400535ae3f5d4c65d0052836ab5c732af",
+      "file": "f4ae0d37fe1fd5bff4dc4789639de107b2d4486a6b29e4a86be4bc0476d5dbac",
+      "elapsed": 18.3797,
+      "saved": "2026-12-17T00:00:11.184+03:00"
+    },
+    "B5": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "787dcabb7c3146cf9cdffdecae6012b3b2da2f8c7d1fa3793f62a860a434838f",
+      "file": "e0ba49867c8dab930924cdff6242fb876bc7d7a50068c2374c5e7c7e3dc49f22",
+      "elapsed": 16.1395,
+      "saved": "2026-12-17T00:00:27.434+03:00"
+    },
+    "B6": {
+      "size": [
+        512,
+        512
+      ],
+      "rgb": "bc6ab644cc5955169c59556af44abc6c237b5b77cf2fd12c6420bf6b53cfbb95",
+      "file": "ae26a314c9667ce903b35de8fa13c3daf8b69a63be86b04e779879edf0f9286e",
+      "elapsed": 17.5053,
+      "saved": "2026-12-17T00:00:45.021+03:00"
+    }
+  },
+  "scheduler": "EulerDiscreteScheduler"
+}

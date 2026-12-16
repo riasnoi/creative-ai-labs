@@ -97,3 +97,8 @@ lab_13/artifacts/** -text
 lab_14/src/original/** -text whitespace=cr-at-eol
 lab_14/artifacts/** -text whitespace=cr-at-eol
 lab_14/docs/LICENSE_model.md -text -whitespace
+
+# Preserve teaching sources and recorded data for LR15-16.
+lab_1516/src/original/** -text -whitespace
+lab_1516/artifacts/** -text -whitespace
+lab_1516/docs/LICENSE_model.md -text -whitespace

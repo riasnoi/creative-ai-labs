@@ -1,0 +1,11 @@
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+Loading pipeline components...:  20%|██        | 1/5 [00:00<00:00,  8.70it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:10<00:07,  3.77s/it]Loading pipeline components...:  80%|████████  | 4/5 [00:11<00:02,  2.97s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:11<00:00,  2.34s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+2026-12-17T00:04:35.630+03:00 repeat_raw 16.0374 2ae290d7893841962b9ba83dd39bc2614fbad6026a8872202cc08eb83732d1e9
+2026-12-17T00:04:48.097+03:00 repeat_styled 9.5102 87b8010292f9ce75bf579afb0c6793b29a8929b23246c567b050d7745412f50a
+2026-12-17T00:04:48.110+03:00 repeat_final 0.0044 b94bebf0c7d1dd30f39421f5b55a5d0b1f1a4af2a933217414e5b4f961a3f63c

@@ -1,0 +1,9 @@
+Ты помощник дизайнера. Заказчику нужна серия из шести изображений в едином стиле. Общий бриф серии (на английском): «poster concept for a science exhibition, abstract constellation of connected nodes, dark background with white and cyan lines, balanced composition, no text, no logo». Для каждой из шести тем ниже составь один JSON-объект для генератора изображений так, чтобы тема была предметом, а общий бриф задавал стиль, свет, палитру и ограничения всей серии. Не используй поиск в интернете и не добавляй ссылки. Ответ: один JSON-массив из шести объектов в одном блоке кода, в порядке тем. Поля каждого объекта — ровно эти семь, значения на английском языке: subject — предмет, 3–12 слов; setting — место или фон, 2–12 слов; style — одно из: flat vector illustration, photorealistic, 3D render, watercolor, minimal geometric, macro photography, pencil sketch, isometric 3D render; lighting — освещение, 1–6 слов; palette — массив из 1–3 цветов ТОЛЬКО из списка: blue, amber, orange, teal, green, red, pink, purple, yellow, gray, black, white; composition — одно из: centered, rule of thirds, symmetrical, top-down, close-up, wide negative space; avoid — массив, элементы ТОЛЬКО из списка: people, text, logo, watermark, blur; перечисли все запреты брифа.
+
+Темы:
+1. a DNA double helix
+2. a nebula with a lone space probe
+3. crystals under a microscope
+4. solar panels and wind turbines
+5. a neural network of glowing nodes
+6. a globe with ocean currents

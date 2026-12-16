@@ -1,0 +1,16 @@
+{
+  "teacher": {
+    "src/original/demo1516.py": "57bd9fe4b5f4988d1916f3d402e5b41a2285c960b93c691d9e58ba94fa6676fe",
+    "src/original/lab09_llm.py": "5eabb31fd8ba76f103020177acfb04cdb2127352cbddf22e67f2c0b4835abcb5",
+    "src/original/lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+    "src/original/lab1516_lib.py": "b7d37dbbf27d25f2631266653474ac96fc554c507d752dc1581b763234e48fd6",
+    "src/original/variants1516.py": "16961b4e1b72fa42cdb22f90cfe73acf34553f0c95596d93b7241381d7d1238f"
+  },
+  "initial_upload_sha256": "c8440ae83d77a41ed2acb22b6a309d9a2b82e20a72ae700636923cc7ab2d29e6",
+  "generation_prefix_bytes": 3266,
+  "generation_prefix_sha256": "809d16606c05c9a751660c8a1a79bb236b84765b4f2f5755d7c5db809f1cab98",
+  "full_experiment": "2edd7232169f008aed979168db0acd18ad6e6151b895631733abde37a103cdea",
+  "engee_export": "ec1ae379695435d13f700fae6ba4e6d0390f41a078bd7c23812c6c110fcfe0bb",
+  "style": "f638b820867c1894daf318d45c2adbad9faf72968b84973cac95b2977b65b6b1",
+  "source": "ЛР 14, artifacts/inputs, перенесена только репродукция стиля с карточкой. Новая генерация и стилизация в Engee 26.12.2-H1."
+}
